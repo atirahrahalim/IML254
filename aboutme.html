@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me</title>
+<body>
+
+<nav class="custom-navbar">
+    <div class="nav-left">
+        <a href="index.html" class="home-icon">🏠</a>
+    </div>
+
+    <div class="nav-right">
+<a href="index.html" class="nav-item">HOME</a>
+        <a href="aboutme.html" class="nav-item">ABOUT ME</a>
+        <a href="education.html" class="nav-item">EDUCATION</a>
+        <a href="family.html" class="nav-item">FAMILY</a>
+        <a href="gallery.html" class="nav-item">GALLERY</a>
+        <a href="interests.html" class="nav-item">INTERESTS</a>
+        <a href="contact.html" class="nav-item">CONTACT</a>
+    </div>
+</nav>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+
+    .custom-navbar {
+        display: flex;
+        justify-content: space-between;  
+        align-items: center;            
+        background-color: skyblue;     
+        padding: 15px 40px;
+        width: 100%;
+    }
+
+    /* Left Side Container styling */
+    .nav-left {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-left .home-icon {
+        text-decoration: none;
+        font-size: 1.8rem;
+        background-color: pink; 
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Right Side Container styling */
+    .nav-right {
+        display: flex;
+        gap: 25px; 
+        align-items: center; /* Ensures text links are perfectly centered vertically */
+    }
+
+    /* Minimal Text Link Style */
+    .nav-item {
+        text-decoration: none;
+        color: #1c2434; 
+        font-size: 0.95rem;
+        font-weight: 700; 
+        letter-spacing: 0.5px;
+        padding: 6px 0;
+        position: relative; /* Setup anchor point for the bottom line */
+        transition: color 0.2s ease;
+    }
+
+    /* --- THE HOVER UNDERLINE --- */
+    .nav-item::after {
+        content: '';
+        position: absolute;
+        bottom: -2px; /* Places the line slightly under the text */
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: black; 
+        transform: scaleX(0); /* Hidden by default */
+        transition: transform 0.25s ease;
+    }
+
+    /* Show the line ONLY when the mouse hovers over it */
+    .nav-item:hover::after {
+        transform: scaleX(1);
+    }
+    
+    .nav-item:hover {
+        color: black;
+    }
+
+    /* Mobile Responsive Layout */
+    @media (max-width: 800px) {
+        .custom-navbar {
+            flex-direction: column;
+            gap: 15px;
+            padding: 15px;
+        }
+        .nav-right {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+    }
+</style>
+
+</a>
+ 
+
+
+
+
+
+
+<div class="about-me-container">
+    <!-- THE CUTE LICENSE CARD -->
+<div class="thennow-container">
+  <div class="thennow-grid">
+    <!-- Then Section -->
+    <div class="thennow-box">
+      <div class="thennow-img-wrapper">
+        <img src="images/thennow.jpeg" width="700" height="400" alt="Atirah Then"/>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="license-card">
+        <!-- Sky Blue Grid Tape Accent at the top -->
+        <div class="grid-tape"></div>
+        
+        <div class="card-body">
+            <!-- Left Side: Profile Picture Box -->
+            <div class="card-photo-area">
+                <div class="photo-box">
+                    <img src="images/oren.jpeg" alt="Me"> 
+                </div>
+            </div>
+            
+            <!-- Right Side: Details Area -->
+            <div class="card-details-area">
+                <h2 class="license-title">PERMANENT LICENSE OF ME</h2>
+                <p class="license-no">NO. ATIRAH2026</p>
+                
+                <div class="info-field">
+                    <span class="field-label">Name:</span>
+                    <span class="field-value handwritten">Atirah</span>
+                </div>
+                
+                <div class="info-field">
+                    <span class="field-label">Date of Birth:</span>
+                    <span class="field-value handwritten">6th October 2006</span>
+                </div>
+
+                <div class="info-field">
+                    <span class="field-label">MBTI:</span>
+                    <span class="field-value handwritten">ISTJ</span>
+                </div>
+
+                <div class="info-field">
+                    <span class="field-label">Height:</span>
+                    <span class="field-value handwritten">162cm</span>
+                </div>
+
+
+                <div class="info-field">
+                    <span class="field-label">Weight:</span>
+                    <span class="field-value handwritten">44.4kg</span>
+                </div>
+
+                <div class="info-field">
+                    <span class="field-label">Starsign:</span>
+                    <span class="field-value handwritten">Libra</span>
+                </div>
+                
+                <div class="license-text-block">
+                    <h4>STATEMENT OF IDENTITY</h4>
+                    <p>This is to certify that the person named and displayed above is officially declared to be a massive drama watcher, sweet treat enthusiast, and information science explorer.</p>
+                </div>
+                
+             
+                
+                <div class="signature-line">
+                    <span class="handwritten">Atirah ~</span>
+                    <label>Signature of her</label>
+                </div>
+
+
+    <!-- NEW: Cute matching small video frame added right underneath -->
+    <div class="video-box">
+        <video controls preload="metadata">
+            <source src="videos/aboutme.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</div>           
+
+ </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Page Background Section Wrapper */
+    .about-me-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 80vh;
+        background-color: #fce4ec; /* Soft base background */
+        padding: 40px 20px;
+    }
+
+    /* THE MAIN ID CARD CONTAINER */
+    .license-card {
+        background-color: #ffb6c1; 
+        width: 100%;
+        max-width: 650px;
+        border: 12px solid #ffccd5; /* Outer soft border wrapper */
+        border-image: repeating-linear-gradient(45deg, #ffb3ba, #ffccd5 20px) 12;
+        border-radius: 24px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        position: relative;
+        padding: 25px 20px;
+        box-sizing: border-box;
+        
+        outline: 4px dashed #333333; 
+        outline-offset: -12px;
+    }
+
+    /* Sky Blue Washi Grid Tape decoration at top */
+    .grid-tape {
+        position: absolute;
+        top: -15px;
+        left: 35%;
+        width: 130px;
+        height: 30px;
+        background-color: #bae1ff; 
+    
+        background-image: linear-gradient(rgba(255,255,255,.4) 2px, transparent 2px),
+                          linear-gradient(90deg, rgba(255,255,255,.4) 2px, transparent 2px);
+        background-size: 10px 10px;
+        transform: rotate(-2deg);
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        z-index: 5;
+    }
+
+    /* Structure split: Photo left, Details right */
+    .card-body {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+        margin-top: 10px;
+    }
+
+    /* Photo Frame Layout (Left Side) */
+    .card-photo-area {
+        flex: 1.1;
+    }
+
+    .photo-box {
+        width: 100%;
+        aspect-ratio: 4 / 5; /* Keeps standard ID portrait ratio */
+        background-color: #eaeaea;
+        border: 4px solid #ffffff;
+        box-shadow: 2px 4px 10px rgba(0,0,0,0.1);
+        overflow: hidden;
+    }
+
+    .photo-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Details Area Text Layout (Right Side) */
+    .card-details-area {
+        flex: 1.9;
+        position: relative; 
+    }
+
+    .license-title {
+        font-family: 'Arial Rounded MT Bold', sans-serif;
+        font-size: 1.15rem;
+        color: #1c2434;
+        letter-spacing: 0.5px;
+        text-align: center;
+        margin-bottom: 2px;
+    }
+
+    .license-no {
+        font-family: monospace;
+        font-size: 0.8rem;
+        color: #444;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    /* Form Fields Styling */
+    .info-field {
+        border-bottom: 1px dashed #666;
+        margin-bottom: 12px;
+        padding-bottom: 2px;
+        display: flex;
+        align-items: flex-end;
+    }
+
+    .field-label {
+        font-size: 0.85rem;
+        font-weight: bold;
+        color: #222;
+        margin-right: 8px;
+    }
+
+   
+    .handwritten {
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+        font-size: 1.1rem;
+        color: #000000;
+        font-weight: bold;
+    }
+
+    /* Center description paragraph block */
+    .license-text-block {
+        margin-top: 15px;
+        background: rgba(255, 255, 255, 0.4);
+        padding: 8px;
+        border-radius: 8px;
+    }
+
+    .license-text-block h4 {
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+        text-align: center;
+        margin-bottom: 4px;
+        color: #222;
+    }
+
+    .license-text-block p {
+        font-size: 0.75rem;
+        line-height: 1.4;
+        color: #333;
+        text-align: justify;
+
+
+    }
+
+    /* THE BLUE INK OVERLAY STAMP EFFECT */
+    .blue-stamp {
+        position: absolute;
+        bottom: 25px;
+        right: 15px;
+        border: 3px double #5b92e5; 
+        color: #5b92e5;             
+        font-family: 'Impact', 'Arial Black', sans-serif;
+        font-size: 1.1rem;
+        line-height: 1.1;
+        padding: 6px 12px;
+        text-align: center;
+        transform: rotate(-12deg);  
+        opacity: 0.75;              
+        border-radius: 50% / 15%;   
+        pointer-events: none;       
+    }
+
+    /* Bottom Signature Area */
+    .signature-line {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    .signature-line label {
+        font-size: 0.65rem;
+        color: #444;
+        border-top: 1px solid #444;
+        width: 100px;
+        text-align: center;
+        margin-top: 2px;
+    }
+
+    /* Mobile Adaptability view */
+    @media (max-width: 550px) {
+        .card-body {
+            flex-direction: column;
+            align-items: center;
+        }
+        .card-photo-area {
+            width: 60%;
+            margin-bottom: 15px;
+        }
+        .blue-stamp {
+            position: relative;
+            bottom: 0;
+            right: 0;
+            margin: 15px auto 0;
+            width: fit-content;
+        }
+    }
+</style>
+
+<section class="playlist-canvas">
+    
+    <div class="playlist-header">
+        <div class="bead-title">
+            <span class="bead">M</span>
+            <span class="bead">Y</span>
+            <span class="bead-gap"></span>
+            <span class="bead">R</span>
+            <span class="bead">E</span>
+            <span class="bead">C</span>
+            <span class="bead">E</span>
+            <span class="bead">N</span>
+            <span class="bead">T</span>
+        </div>
+        <h1 class="main-playlist-title">PLAYLIST</h1>
+        <p class="playlist-subtitle">this week edition</p>
+    </div>
+
+
+
+
+
+
+    <div class="songs-grid">
+
+
+
+        <a href="https://open.spotify.com/track/7dk7jxKBun1JQ2pPPBxDYl?si=wr-gbhA-QkiHIf8w_nxSzg&rowId=61e964f581810c9a" target="_blank" class="track-box">
+            <div class="album-art">
+                <img src="images/yeonjun.jpg" alt="Boyfriend">
+            </div>
+            <div class="track-info">
+                <h3>BOYFRIEND</h3>
+                <p class="artist-name">YEONJUN</p>
+                <div class="player-controls">⏮ ⏸ ⏭</div>
+            </div>
+        </a>
+
+
+        <a href="https://open.spotify.com/track/37xebnhvUyM8VyyDDeo65d?si=yyvG2CTkTZCyhhcB3wFozQ&rowId=64cf27276d5155c5" target="_blank" class="track-box">
+            <div class="album-art">
+                <img src="images/longshot.jpg" alt="Never let go">
+            </div>
+            <div class="track-info">
+                <h3>NEVER LET GO</h3>
+                <p class="artist-name">- LNGSHOT -</p>
+                <div class="player-controls">⏮ ⏸ ⏭</div>
+            </div>
+        </a>
+
+
+        <a href="https://open.spotify.com/track/0YJFlxeHMUr9MxSDQVuQJA?si=pgrP8cefTe-kVi4Vk9cvKw&rowId=7dd61c52e062bc0f" target="_blank" class="track-box">
+            <div class="album-art">
+                <img src="images/mytime.jpg" alt="My time">
+            </div>
+            <div class="track-info">
+                <h3>MY TIME</h3>
+                <p class="artist-name">- BTS -</p>
+                <div class="player-controls">⏮ ⏸ ⏭</div>
+            </div>
+        </a>
+
+
+        <a href="https://open.spotify.com/track/53sDnvNZNq2vvQmD9SxvWL?si=_YVfEmD-RVWOVgm8b-6etw&rowId=dd044d76a3080af9" target="_blank" class="track-box">
+            <div class="album-art">
+                <img src="images/fataltrouble.jpeg" alt="Fatal trouble">
+            </div>
+            <div class="track-info">
+                <h3>FATAL TROUBLE</h3>
+                <p class="artist-name">ENHYPEN </p>
+                <div class="player-controls">⏮ ⏸ ⏭</div>
+            </div>
+        </a>
+
+
+        <a href="https://open.spotify.com/track/6pXvUGmcypzmUlTMlgkGhy?si=7Nrk02UCTpGItYS-FLOGvQ&rowId=2046a673ea9050b2" target="_blank" class="track-box">
+            <div class="album-art">
+                <img src="images/21st.jpeg" alt="21st Century Romance">
+            </div>
+            <div class="track-info">
+                <h3>21st CENTURY ROMANCE</h3>
+                <p class="artist-name">TXT</p>
+                <div class="player-controls">⏮ ⏸ ⏭</div>
+            </div>
+        </a>
+
+
+        <a href="https://open.spotify.com/track/6rY5FAWxCdAGllYEOZMbjW?si=jwG5SBqcSniJsAUorAuugQ&rowId=2567ca38d4109edf" target="_blank" class="track-box">
+            <div class="album-art">
+                <img src="images/joji.jpeg" alt="Slow dancing in the dark">
+            </div>
+            <div class="track-info">
+                <h3>SLOW DANCING IN THE DARK</h3>
+                <p class="artist-name">JOJI</p>
+                <div class="player-controls">⏮ ⏸ ⏭</div>
+            </div>
+        </a>
+
+
+
+
+  <!-- The Blue Ink Overlay Stamp from image_4dce21.jpg -->
+                <div class="blue-stamp">listem to me!!</div>
+
+
+  
+    </div>
+
+    <div class="floating-sticker sticker-music">♫⋆｡♪ ₊˚♬ ﾟ.</div>
+    <div class="floating-sticker sticker-music">ᯓ‎𝄞 ˎˊ˗</div>
+    <div class="floating-sticker sticker-smiley">𓆉𓇼 ⋆.˚ 𓆝⋆.˚ 𓇼𓆉</div>
+    <div class="floating-sticker sticker-star">⠀
+⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀    ⠀⠀ ⠀⠀:¨ ·.· ¨:
+⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ `· . 𐙚</div>
+</section>
+
+<style>
+    /* --- MAIN CANVAS BACKGROUND --- */
+    .playlist-canvas {
+        background-color: #8c7aa9; 
+        padding: 60px 20px;
+        min-height: 100vh;
+        position: relative;
+        overflow: hidden;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* --- THE BEADED TITLE HEADER --- */
+    .playlist-header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    /* Small circular alpha-beads styling */
+    .bead-title {
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+        margin-bottom: 10px;
+    }
+
+    .bead {
+        background-color: #ffffff;
+        color: #8c7aa9;
+        font-weight: 900;
+        font-size: 0.85rem;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .bead-gap {
+        width: 12px;
+    }
+
+    /* Huge chalky display playlist title */
+    .main-playlist-title {
+        font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif;
+        font-size: 4.5rem;
+        color: #4a3b68; /* Darker purple ink pop color */
+        letter-spacing: 2px;
+        line-height: 0.9;
+        text-shadow: 2px 2px 0px #ffffff;
+        margin: 5px 0;
+    }
+
+    .playlist-subtitle {
+        font-family: 'Courier New', monospace;
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 1.1rem;
+        letter-spacing: 1px;
+    }
+
+    /* --- SONGS GRID STRUCTURE --- */
+    .songs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 25px;
+        max-width: 900px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+    }
+
+    /* --- INDIVIDUAL TRACK CARDS (Clickable links) --- */
+    .track-box {
+        background: transparent;
+        border: 2px dashed rgba(255, 255, 255, 0.6); /* White chalk outline style */
+        border-radius: 12px;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        text-decoration: none; /* Removes anchor underline */
+        transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    /* Gentle responsive feedback when choosing/hovering over a song */
+    .track-box:hover {
+        transform: scale(1.03);
+        background-color: rgba(255, 255, 255, 0.1);
+        border-color: #ffffff;
+    }
+
+    /* Square Album Image Wrap */
+    .album-art {
+        width: 100px;
+        height: 100px;
+        background-color: #333;
+        border-radius: 4px;
+        overflow: hidden;
+        flex-shrink: 0;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .album-art img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Right text settings */
+    .track-info {
+        flex-grow: 1;
+        color: #ffffff;
+    }
+
+    .track-info h3 {
+        font-family: 'Comic Sans MS', sans-serif;
+        font-size: 1.1rem;
+        margin-bottom: 4px;
+        line-height: 1.2;
+    }
+
+    .artist-name {
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+        opacity: 0.9;
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    .player-controls {
+        font-size: 0.75rem;
+        letter-spacing: 3px;
+        opacity: 0.7;
+    }
+
+    /* --- Y2K FLOATING RANDOM STICKERS --- */
+    .floating-sticker {
+        position: absolute;
+        font-size: 2rem;
+        opacity: 0.8;
+        pointer-events: none; /* Keeps stickers from blocking mouse clicks */
+        z-index: 1;
+    }
+
+    .sticker-heart { top: 12%; left: 15%; transform: rotate(-15deg); }
+    .sticker-rainbow { top: 45%; left: 5%; font-size: 2.5rem; }
+    .sticker-smiley { top: 48%; right: 48%; }
+    .sticker-star { top: 25%; right: 8%; transform: rotate(20deg); }
+
+    /* Responsive Adjustability */
+    @media (max-width: 768px) {
+        .main-playlist-title { font-size: 3rem; }
+        .songs-grid { grid-template-columns: 1fr; }
+        .floating-sticker { display: none; } /* Clear clutter on mobile screens */
+    }
+
+
+}
+
+/* Creates matching margins and borders for your small video container */
+.video-box {
+    width: 100%;
+    margin-top: 15px;       
+    aspect-ratio: 16 / 9;  
+    background-color: #000000;
+    border: 4px solid #ffffff; 
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* Forces the inner video player engine to align cleanly inside the frame */
+.video-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;      
+    display: block;
+}
+</style>
+</body>
+</html>
+

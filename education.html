@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>My Education</title>
+
+
+<nav class="custom-navbar">
+    <div class="nav-left">
+        <a href="index.html" class="home-icon">🏠</a>
+    </div>
+
+    <div class="nav-right">
+        <a href="index.html" class="nav-item">HOME</a>
+        <a href="aboutme.html" class="nav-item">ABOUT ME</a>
+        <a href="education.html" class="nav-item">EDUCATION</a>
+        <a href="family.html" class="nav-item">FAMILY</a>
+        <a href="gallery.html" class="nav-item">GALLERY</a>
+        <a href="interests.html" class="nav-item">INTERESTS</a>
+        <a href="contact.html" class="nav-item">CONTACT</a>
+    </div>
+</nav>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .custom-navbar {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;            
+        background-color: skyblue;      
+        padding: 15px 40px;
+        width: 100%;
+    }
+
+    /* Left Side Container styling */
+    .nav-left {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-left .home-icon {
+        text-decoration: none;
+        font-size: 1.8rem;
+        background-color: pink; 
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Right Side Container styling */
+    .nav-right {
+        display: flex;
+        gap: 25px; /* Perfect horizontal spacing between text words */
+        align-items: center; /* Ensures text links are perfectly centered vertically */
+    }
+
+    /* Minimal Text Link Style */
+    .nav-item {
+        text-decoration: none;
+        color: #1c2434; 
+        font-size: 0.95rem;
+        font-weight: 700; 
+        letter-spacing: 0.5px;
+        padding: 6px 0;
+        position: relative; 
+        transition: color 0.2s ease;
+    }
+
+    /* --- THE HOVER UNDERLINE --- */
+    .nav-item::after {
+        content: '';
+        position: absolute;
+        bottom: -2px; /* Places the line slightly under the text */
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: black; 
+        transform: scaleX(0); 
+        transition: transform 0.25s ease;
+    }
+
+  
+    .nav-item:hover::after {
+        transform: scaleX(1);
+    }
+    
+    .nav-item:hover {
+        color: black; 
+    }
+
+    /* Mobile Responsive Layout */
+    @media (max-width: 800px) {
+        .custom-navbar {
+            flex-direction: column;
+            gap: 15px;
+            padding: 15px;
+        }
+        .nav-right {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+    }
+</style>
+
+<div class="education-layout-box">
+<div class="education-card">   
+<div class="education-header">
+<h2>Education Journey</h2>
+<p class="education-tagline">🎓 My Academic Milestones & Qualifications</p>
+</div>
+<div class="education-timeline">
+
+      
+<div class="timeline-item">
+<div class="timeline-dot dot-purple"></div>
+<div class="timeline-content">
+<span class="timeline-date date-purple">2024 - Present</span>
+<!-- Flex container to align the logo side-by-side with text -->
+  <div class="edu-school-header-block">
+    <img src="images/uitmk.png" alt="School Logo" class="edu-school-logo" />
+
+<h3>Diploma of Information Science</h3>
+<p class="institution">Universiti Teknologi Mara</p>
+<p class="description">Specializing in Science Information and a little bit about computer.</p>
+
+<!-- Interactive TikTok Link Badge -->
+          <div class="timeline-media-links">
+            <a href="https://www.tiktok.com/@uitm.kedah?_r=1&_t=ZS-96xeqdgiTHZ" target="_blank" rel="noopener noreferrer" class="edu-tiktok-link">
+              <span class="tiktok-icon">🎬</span> View my University on TikTok
+            </a>
+          </div> 
+
+<div class="skills-learned">
+<span class="skill-tag">Library informatics</span>
+<span class="skill-tag">HTML/CSS/JS</span>
+<span class="skill-tag">Customer service</span>
+</div>
+</div>
+</div>
+
+
+<div class="timeline-item">
+<div class="timeline-dot dot-blue"></div>
+<div class="timeline-content">
+<span class="timeline-date date-blue">2022 - 2024</span>
+
+<!-- Flex container to align the logo side-by-side with text -->
+  <div class="edu-school-header-block">
+    <img src="images/smkmelor.png" alt="School Logo" class="edu-school-logo" />
+
+<h3>Sastera dan Perniagaan</h3>
+<p class="institution">Sekolah Menengah Kebangsaan Melor</p>
+<p class="description">Graduated with excellent Sijil Pelajaran Malaysia (SPM) and getting into the top 5 students' list.</p>
+
+<!-- Interactive TikTok Link Badge -->
+          <div class="timeline-media-links">
+            <a href="https://www.tiktok.com/@smk.melor?_r=1&_t=ZS-96xeT1FqoFw" target="_blank" rel="noopener noreferrer" class="edu-tiktok-link">
+              <span class="tiktok-icon">🎬</span> View my High School on TikTok
+            </a>
+          </div>
+
+
+<div class="skills-learned">
+<span class="skill-tag">Literature</span>
+<span class="skill-tag">Business study</span>
+<span class="skill-tag">Arts</span>
+</div>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-dot dot-pink"></div>
+<div class="timeline-content">
+<span class="timeline-date date-pink">2017 - 2021</span>
+
+<!-- Flex container to align the logo side-by-side with text -->
+  <div class="edu-school-header-block">
+    <img src="images/skbp.jpeg" alt="School Logo" class="edu-school-logo" />
+<h3>Middle School/Pre-school</h3>
+<p class="institution">Sekolah Rendah Kebangsaan Buloh Poh</p>
+<p class="description">Always getting into the top 3 students in the class for every examinations.</p>
+<div class="skills-learned">
+<span class="skill-tag">Languages</span>
+<span class="skill-tag">Religion</span>
+<span class="skill-tag">Mathematic</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<style>
+  .education-layout-box {
+    display: block;
+    width: 100%;
+    max-width: 800px; 
+    margin: 30px auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+  }
+
+  .education-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 35px;
+    box-sizing: border-box;
+  }
+
+  .education-header h2 {
+    color: #3b2073; 
+    margin: 0 0 5px 0;
+    font-size: 2rem;
+  }
+
+  .education-tagline {
+    color: #6a1b9a;
+    font-weight: 600;
+    margin: 0 0 35px 0;
+  }
+
+  /* --- TIMELINE STRUCTURE --- */
+  .education-timeline {
+    position: relative;
+    border-left: 3px solid #e1bbe7; 
+    margin-left: 20px;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  
+  .timeline-item {
+    position: relative;
+  }
+
+  
+  .timeline-dot {
+    position: absolute;
+    left: -41px; 
+    top: 4px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 2;
+  }
+
+  
+  .dot-purple { background-color: #9c27b0; }
+  .dot-blue   { background-color: #2196f3; }
+  .dot-pink   { background-color: #e91e63; }
+
+ 
+  .timeline-content {
+    background: #fdfbfe;
+    border: 1px solid #f3e5f5;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  
+  .timeline-content:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(106, 27, 154, 0.08);
+  }
+
+  
+  .timeline-date {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+  .date-purple { background-color: #f3e5f5; color: #9c27b0; }
+  .date-blue   { background-color: #e3f2fd; color: #2196f3; }
+  .date-pink   { background-color: #fce4ec; color: #e91e63; }
+
+  .timeline-content h3 {
+    margin: 0 0 5px 0;
+    color: #2d2d2d;
+    font-size: 1.25rem;
+  }
+
+  .institution {
+    margin: 0 0 12px 0;
+    color: #6a1b9a;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .description {
+    margin: 0 0 15px 0;
+    color: #555555;
+    line-height: 1.5;
+    font-size: 0.95rem;
+  }
+
+
+  .timeline-media-links {
+    margin-bottom: 15px;
+  }
+
+  .edu-tiktok-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #fff3e0; 
+    color: #ff9800;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px dashed #ffb74d;
+    transition: background-color 0.2s, transform 0.2s;
+  }
+
+  .edu-tiktok-link:hover {
+    background-color: #ffe0b2;
+    transform: scale(1.03);
+    color: #e65100;
+  }
+
+  .tiktok-icon {
+    font-size: 1rem;
+  }
+  /* Skill Badge Tags */
+  .skills-learned {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .skill-tag {
+    background-color: #f5f5f5;
+    color: #444444;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid #e0e0e0;
+  }
+
+  /* Mobile Tweaks */
+  @media (max-width: 600px) {
+    .education-timeline {
+      margin-left: 10px;
+      padding-left: 20px;
+    }
+    .timeline-dot {
+      left: -31px;
+    }
+    .timeline-content {
+      padding: 15px;
+    }
+  }
+</style>
+
+

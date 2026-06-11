@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Contact Me</title>
+
+<nav class="custom-navbar">
+    <div class="nav-left">
+        <a href="index.html" class="home-icon">🏠</a>
+    </div>
+
+    <div class="nav-right">
+<a href="index.html" class="nav-item">HOME</a>
+        <a href="aboutme.html" class="nav-item">ABOUT ME</a>
+        <a href="education.html" class="nav-item">EDUCATION</a>
+        <a href="family.html" class="nav-item">FAMILY</a>
+        <a href="gallery.html" class="nav-item">GALLERY</a>
+        <a href="interests.html" class="nav-item">INTERESTS</a>
+        <a href="contact.html" class="nav-item">CONTACT</a>
+    </div>
+</nav>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+   
+    .custom-navbar {
+	position: absolute;  
+   	 top: 0;              
+    	left: 0;             
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;           
+        background-color: skyblue;      
+        padding: 15px 40px;
+        width: 100%;
+
+    }
+
+    /* Left Side Container styling */
+    .nav-left {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-left .home-icon {
+        text-decoration: none;
+        font-size: 1.8rem;
+        background-color: pink; 
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Right Side Container styling */
+    .nav-right {
+        display: flex;
+        gap: 25px; /* Perfect horizontal spacing between text words */
+        align-items: center; /* Ensures text links are perfectly centered vertically */
+    }
+
+    /* Minimal Text Link Style */
+    .nav-item {
+        text-decoration: none;
+        color: #1c2434; 
+        font-size: 0.95rem;
+        font-weight: 700; 
+        letter-spacing: 0.5px;
+        padding: 6px 0;
+        position: relative; /* Setup anchor point for the bottom line */
+        transition: color 0.2s ease;
+    }
+
+    /* --- THE HOVER UNDERLINE --- */
+    .nav-item::after {
+        content: '';
+        position: absolute;
+        bottom: -2px; /* Places the line slightly under the text */
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: black; /* Blue hover line color */
+        transform: scaleX(0); /* Hidden by default */
+        transition: transform 0.25s ease;
+    }
+
+    /* Show the line ONLY when the mouse hovers over it */
+    .nav-item:hover::after {
+        transform: scaleX(1);
+    }
+    
+    .nav-item:hover {
+        color: black; 
+    }
+
+    /* Mobile Responsive Layout */
+    @media (max-width: 800px) {
+        .custom-navbar {
+            flex-direction: column;
+            gap: 15px;
+            padding: 15px;
+        }
+        .nav-right {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+    }
+</style>
+
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Navbar structure to split left and right */
+    .custom-navbar {
+        display: flex;
+        justify-content: space-between; /* Pushes icon to left, links to right */
+        align-items: center;
+        background-color: salmonpink; 
+        padding: 20px 50px;
+        width: 100%;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+    }
+
+    /* Left Side Styling */
+    .nav-left .home-icon {
+        text-decoration: none;
+        font-size: 1.8rem;
+    }
+
+    /* Right Side Container */
+    .nav-right {
+        display: flex;
+        gap: 25px; /* Spacing between text links */
+    }
+
+    /* Minimal Text Link Style */
+    .nav-item {
+        text-decoration: none;
+        color: #2b2b2b; /* Dark charcoal text color */
+        font-size: 0.95rem;
+        font-weight: 700; /* Bold text style matching the image */
+        letter-spacing: 0.5px;
+        padding: 8px 0;
+        position: relative; /* Setup anchor point for the bottom line */
+        transition: color 0.2s ease;
+    }
+
+    /* --- THE HOVER UNDERLINE --- */
+    /* This creates the line block floor underneath the link text */
+    .nav-item::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 2px; 
+        background-color: black; 
+        transform: scaleX(0); /* Hidden by default */
+        transition: transform 0.25s ease;
+    }
+
+    /* Show the line ONLY when the mouse hovers over it */
+    .nav-item:hover::after {
+        transform: scaleX(1);
+    }
+    
+    .nav-item:hover {
+        color: black; 
+    }
+
+    /* Mobile Responsive Fix */
+    @media (max-width: 800px) {
+        .custom-navbar {
+            flex-direction: column;
+            gap: 15px;
+            padding: 15px;
+        }
+        .nav-right {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+    }
+</style>
+ 
+    
+</head>
+<body>
+
+    <div class="contact-container">
+        
+        <div class="cards-grid">
+            
+            <a href="tel:+60194015611" class="contact-card">
+                <div class="icon-circle">📞</div>
+                <h3>+60 19-4015611</h3>
+                <p>Give me a call if you need anything.</p>
+            </a>
+
+            <a href="mailto:atirahrhlm@gmail.com.com" class="contact-card">
+                <div class="icon-circle">✉️</div>
+                <h3>atirahrhlm@gmail.com</h3>
+                <p>Drop me an email anytime! I usually respond within 24 business hours.</p>
+            </a>
+
+            <a href="https://www.instagram.com/atirahrhlm?igsh=MXBqbTRhem82end6bQ%3D%3D&utm_source=qr" target="_blank" class="contact-card">
+                <div class="icon-circle">📸</div>
+                <h3>@atirahrhlm</h3>
+                <p>Follow my social page to check out my life updates.</p>
+            </a>
+
+        </div>
+
+        <div class="bottom-split">
+            
+            <div class="form-side">
+                <form action="#" method="POST">
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Your Email Address" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="What is this regarding?" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Message</label>
+                        <textarea rows="5" placeholder="Type your message here..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit Button</button>
+                </form>
+            </div>
+
+            <div class="info-side">
+                <h2>Information ? Send <br>Me a <span class="highlight-text">Message</span></h2>
+ 
+                
+                <div class="social-footer">
+                    <p>Check Out my Social Media:</p>
+                    <div class="social-icons">
+                        <a href="#" class="mini-icon">📘</a>
+                        <a href="#" class="mini-icon">📸</a>
+                        <a href="#" class="mini-icon">🎥</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+<style>
+        /* General Styling Setup */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #DB7093; /* Warm, creamy off-white background */
+            color: #4a154b; /* Deep plum/purple text color */
+            padding: 40px 20px;
+        }
+
+        .contact-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* --- TOP CARDS SECTION --- */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .contact-card {
+            background-color: #fbf5e6; 
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+		margin-top: 120px;
+            text-decoration: none; 
+            color: inherit; 
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(74, 21, 75, 0.1);
+        }
+
+        .icon-circle {
+            background-color: #4a154b;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .contact-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .contact-card p {
+            font-size: 0.85rem;
+            color: #7a627a;
+            line-height: 1.4;
+        }
+
+        /* --- BOTTOM TWO-COLUMN LAYOUT --- */
+        .bottom-split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        /* Left Side Form Styling */
+        .form-side .input-group {
+            margin-bottom: 20px;
+        }
+
+        .form-side label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .form-side input, 
+        .form-side textarea {
+            width: 100%;
+            padding: 12px 15px;
+            background-color: #fbf5e6;
+            border: none;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            color: #4a154b;
+            outline: none;
+        }
+
+        .form-side input::placeholder, 
+        .form-side textarea::placeholder {
+            color: #cbbbc1;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background-color: skyblue; 
+            color: white;
+            border: none;
+            padding: 14px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .submit-btn:hover {
+            background-color: pink;
+        }
+
+        /* Right Side Text Info Styling */
+        .info-side h2 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .highlight-text {
+            color: #FFB6C1; 
+        }
+
+        .info-description {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #7a627a;
+            margin-bottom: 40px;
+        }
+
+        .social-footer p {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .mini-icon {
+            background-color: #f5e1e6;
+            color: #4a154b;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 16px;
+            transition: background 0.2s;
+        }
+
+        .mini-icon:hover {
+            background-color: #4a154b;
+            color: white;
+        }
+
+
+        @media (max-width: 768px) {
+            .bottom-split {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .info-side {
+                order: -1;
+            }
+        }
+    </style>
+</body>
+</html>

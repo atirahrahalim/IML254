@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>My Family Tree</title>
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fdfaf6;
+            color: #1c2434;
+        }
+
+        /* --- NAVIGATION BAR --- */
+        .custom-navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: skyblue;
+            padding: 20px 50px;
+            width: 100%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .nav-left .home-icon {
+            text-decoration: none;
+            font-size: 1.8rem;
+            background-color: pink;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .nav-item {
+            text-decoration: none;
+            color: #2b2b2b;
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            padding: 8px 0;
+            position: relative;
+            transition: color 0.2s ease;
+        }
+
+        .nav-item::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: black;
+            transform: scaleX(0);
+            transition: transform 0.25s ease;
+        }
+
+        .nav-item:hover::after {
+            transform: scaleX(1);
+        }
+        
+        .nav-item:hover {
+            color: black;
+        }
+
+        /* --- MAIN LAYOUT CONTAINER --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        .page-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1c2434;
+            margin-bottom: 60px;
+            font-weight: 800;
+        }
+
+        /* --- VISUAL FAMILY TREE --- */
+        .tree-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+
+        .tree-level {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            width: 100%;
+        }
+
+        /* Connecting lines logic using pure CSS pseudo-elements */
+        .tree-level::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 20px;
+            background-color: #ffccd5;
+            z-index: -1;
+        }
+
+        .tree-level:last-of-type::after {
+            display: none; /* No line below the final level */
+        }
+
+        /* Individual Profile Node Boxes */
+        .member-node {
+            background-color: #ffffff;
+            border: 2px solid #ffccd5;
+            border-radius: 16px;
+            padding: 15px 25px;
+            text-align: center;
+            min-width: 160px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+            transition: transform 0.2s;
+        }
+
+        .member-node:hover {
+            transform: translateY(-3px);
+            border-color: #1a0dab;
+        }
+
+        .node-avatar {
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+
+        .member-node h3 {
+            font-size: 1.1rem;
+            color: #1c2434;
+        }
+
+        .member-node p {
+            font-size: 0.85rem;
+            color: #7f5a5e;
+            font-weight: 500;
+        }
+
+        /* --- PICTURE GALLERY SECTION --- */
+        .gallery-title {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            border-left: 4px solid #1a0dab;
+            padding-left: 15px;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        /* Polaroid / Memory Card Style Layout */
+        .photo-card {
+            background-color: #ffffff;
+            border: 1px solid #eaeaea;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+        }
+
+        .photo-wrapper {
+            width: 100%;
+            height: 220px;
+            background-color: #f0f0f0; /* Placeholder color */
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+
+        .photo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Keeps imagery from squishing or distorting */
+        }
+
+        .photo-card p {
+            font-size: 0.9rem;
+            color: #555;
+            font-style: italic;
+            text-align: center;
+        }
+
+        /* Mobile Fixes */
+        @media (max-width: 800px) {
+            .custom-navbar { flex-direction: column; gap: 15px; }
+            .nav-right { flex-wrap: wrap; justify-content: center; }
+            .tree-level { flex-direction: column; align-items: center; gap: 15px; }
+            .tree-level::after { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="custom-navbar">
+        <div class="nav-left">
+            <a href="index.html" class="home-icon">🏠</a>
+        </div>
+        <div class="nav-right">
+            <a href="index.html" class="nav-item">HOME</a>
+            <a href="aboutme.html" class="nav-item">ABOUT ME</a>
+            <a href="education.html" class="nav-item">EDUCATION</a>
+            <a href="family.html" class="nav-item">FAMILY</a>
+            <a href="gallery.html" class="nav-item">GALLERY</a>
+            <a href="interests.html" class="nav-item">INTERESTS</a>
+            <a href="contact.html" class="nav-item">CONTACT</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">My Family Tree</h1>
+
+        <section class="tree-section">
+            
+            <div class="tree-level">
+                <div class="member-node">
+                    <div class="node-avatar">👴</div>
+                    <h3>Rashid@Jusoh</h3>
+                    <p>Grandfather</p>
+                </div>
+                <div class="member-node">
+                    <div class="node-avatar">👵</div>
+                    <h3>Noor</h3>
+                    <p>Grandmother</p>
+                </div>
+
+                <div class="member-node">
+                    <div class="node-avatar">👴</div>
+                    <h3>Ibrahim</h3>
+                    <p>Grandfather</p>
+                </div>
+                <div class="member-node">
+                    <div class="node-avatar">👵</div>
+                    <h3>Esah</h3>
+                    <p>Grandmother</p>
+                </div>
+
+            </div>
+
+            <div class="tree-level">
+                <div class="member-node">
+                    <div class="node-avatar">👨
+			</div>
+                    <h3>Mohd.Rahalim</h3>
+                    <p>Father</p>
+                </div>
+                <div class="member-node">
+                    <div class="node-avatar">👩
+		</div>
+                    <h3>Nor Fadilah</h3>
+                    <p>Mother</p>
+                </div>
+            </div> 
+
+
+      <div class="tree-level">
+                <div class="member-node">
+                    <div class="node-avatar">👦
+		</div>
+                    <h3>Amin Irshad</h3>
+                    <p>First born</p>
+                </div>
+
+                <div class="member-node">
+                    <div class="node-avatar">👦
+			</div>
+                    <h3>Muhammad Azim</h3>
+                    <p>Second born</p>
+     			 </div>
+
+               <div class="member-node"
+                     style="border-color: #1a0dab;"> <div class="node-avatar">🙋‍♀️</div>
+			<h3>Nor Atirah</h3>
+                    <p>Third born</p>
+                </div>
+
+                <div class="member-node">
+                    <div class="node-avatar">👧</div>
+                    <h3>Nor Afiqah</h3>
+                    <p>Fourth born/Youngest</p> 
+		</div>
+                
+                </div>
+            </div>
+
+        </section>
+
+  
+
+</body>
+</html>

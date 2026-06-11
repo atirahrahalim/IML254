@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Gallery</title>
+<body>
+
+<nav class="custom-navbar">
+    <div class="nav-left">
+        <a href="index.html" class="home-icon">🏠</a>
+    </div>
+
+    <div class="nav-right">
+        <a href="index.html" class="nav-item">HOME</a>
+	<a href="aboutme.html" class="nav-item">ABOUT ME</a>
+        <a href="education.html" class="nav-item">EDUCATION</a>
+        <a href="family.html" class="nav-item">FAMILY</a>
+        <a href="gallery.html" class="nav-item">GALLERY</a>
+        <a href="interests.html" class="nav-item">INTERESTS</a>
+        <a href="contact.html" class="nav-item">CONTACT</a>
+    </div>
+</nav>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* THE FIX: This centers everything vertically and forces left/right split */
+    .custom-navbar {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;           
+        background-color: skyblue;      
+        padding: 15px 40px;
+        width: 100%;
+    }
+
+    /* Left Side Container styling */
+    .nav-left {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-left .home-icon {
+        text-decoration: none;
+        font-size: 1.8rem;
+        background-color: pink; 
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Right Side Container styling */
+    .nav-right {
+        display: flex;
+        gap: 25px; /* Perfect horizontal spacing between text words */
+        align-items: center; /* Ensures text links are perfectly centered vertically */
+    }
+
+    /* Minimal Text Link Style */
+    .nav-item {
+        text-decoration: none;
+        color: #1c2434; 
+        font-size: 0.95rem;
+        font-weight: 700; 
+        letter-spacing: 0.5px;
+        padding: 6px 0;
+        position: relative; /* Setup anchor point for the bottom line */
+        transition: color 0.2s ease;
+    }
+
+    /* --- THE HOVER UNDERLINE --- */
+    .nav-item::after {
+        content: '';
+        position: absolute;
+        bottom: -2px; /* Places the line slightly under the text */
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: black; 
+        transform: scaleX(0); /* Hidden by default */
+        transition: transform 0.25s ease;
+    }
+
+    /* Show the line ONLY when the mouse hovers over it */
+    .nav-item:hover::after {
+        transform: scaleX(1);
+    }
+    
+    .nav-item:hover {
+        color: black; 
+    }
+
+    /* Mobile Responsive Layout */
+    @media (max-width: 800px) {
+        .custom-navbar {
+            flex-direction: column;
+            gap: 15px;
+            padding: 15px;
+        }
+        .nav-right {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+    }
+</style> 
+
+
+
+<!-- GALLERY SECTION -->
+<div class="mygallery-layout-box">
+  <div class="mygallery-card">
+    
+    <!-- Header Block -->
+    <div class="mygallery-header">
+      <h2>My Gallery</h2>
+      <p class="mygallery-tagline">📸 Visual snippets of my journey, memories, and captured moments.</p>
+    </div>
+
+    <!-- Interactive Filter Buttons -->
+    <div class="mygallery-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="myself">Myself</button>
+      <button class="filter-btn" data-filter="framily">Framily</button>
+      <button class="filter-btn" data-filter="life">Life</button>
+    </div>
+
+    <!-- Responsive Photo Grid -->
+    <div class="mygallery-grid">
+      
+      <!-- Image 1 (Myself) -->
+      <div class="mygallery-item" data-category="myself">
+        <div class="mygallery-img-wrapper">
+          <img src="images/1.jpeg" alt="myself">
+          <div class="img-overlay">
+            <span>雰囲気 🎈</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 2 (Framily) -->
+      <div class="mygallery-item" data-category="framily">
+        <div class="mygallery-img-wrapper">
+          <img src="images/mensis.jpeg" alt="Aesthetic Lens">
+          <div class="img-overlay">
+            <span>素敵な👩🏻‍👧🏻</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 3 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/food1.jpeg" alt="Foodie">
+          <div class="img-overlay">
+            <span>おいしい ☕</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 4 (Myself) -->
+      <div class="mygallery-item" data-category="myself">
+        <div class="mygallery-img-wrapper">
+          <img src="images/1sunset.jpeg" alt="Healing">
+          <div class="img-overlay">
+            <span> 美しさ 🌲</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 5 (Framily) -->
+      <div class="mygallery-item" data-category="framily">
+        <div class="mygallery-img-wrapper">
+          <img src="images/bertiga.jpeg" alt="Photography">
+          <div class="img-overlay">
+            <span>かわいい 🔍</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 6 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/blockblast.jpeg" alt="Proud">
+          <div class="img-overlay">
+            <span>興奮した ✨</span>
+          </div>
+        </div>
+      </div>
+
+	<!-- Image 7 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/game.jpeg" alt="Proud">
+          <div class="img-overlay">
+            <span>興奮した ✨</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 8 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/bingsu.jpeg" alt="nyum">
+          <div class="img-overlay">
+            <span>おいしい ☕</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Image 9 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/cheesecake.jpeg" alt="nyum">
+          <div class="img-overlay">
+            <span>おいしい ☕</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Image 10 (Framily) -->
+      <div class="mygallery-item" data-category="framily">
+        <div class="mygallery-img-wrapper">
+          <img src="images/raya2023.jpeg" alt="friends">
+          <div class="img-overlay">
+            <span>素敵な🫂</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Image 11 (Framily) -->
+      <div class="mygallery-item" data-category="framily">
+        <div class="mygallery-img-wrapper">
+          <img src="images/2023.jpeg" alt="friends">
+          <div class="img-overlay">
+            <span>素敵な🫂</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Image 12 (Framily) -->
+      <div class="mygallery-item" data-category="framily">
+        <div class="mygallery-img-wrapper">
+          <img src="images/berdua.jpeg" alt="friends">
+          <div class="img-overlay">
+            <span>素敵な🫂</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 13 (Myself) -->
+      <div class="mygallery-item" data-category="myself">
+        <div class="mygallery-img-wrapper">
+          <img src="images/anotherme.jpeg" alt="Healing">
+          <div class="img-overlay">
+            <span> 美しさ 🌲</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 14 (Framily) -->
+      <div class="mygallery-item" data-category="framily">
+        <div class="mygallery-img-wrapper">
+          <img src="images/rayahaji.jpeg" alt="friends">
+          <div class="img-overlay">
+            <span>素敵な🫂</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 15 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/llaollao.jpeg" alt="nyum">
+          <div class="img-overlay">
+            <span>おいしい ☕</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 16 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/ecoshop.jpeg" alt="shopping">
+          <div class="img-overlay">
+            <span>買い物 💸</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 17 (Framily) -->
+      <div class="mygallery-item" data-category="framily">
+        <div class="mygallery-img-wrapper">
+          <img src="images/embong.jpeg" alt="friends">
+          <div class="img-overlay">
+            <span>消える😔</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image 18 (Myself) -->
+      <div class="mygallery-item" data-category="myself">
+        <div class="mygallery-img-wrapper">
+          <img src="images/meagain.jpeg" alt="Healing">
+          <div class="img-overlay">
+            <span> 眼鏡 👓</span>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- Image 19 (Myself) -->
+      <div class="mygallery-item" data-category="myself">
+        <div class="mygallery-img-wrapper">
+          <img src="images/mee.jpeg" alt="Beauty">
+          <div class="img-overlay">
+            <span> 女神🌼</span>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- Image 20 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/llaollao2.jpeg" alt="nyum">
+          <div class="img-overlay">
+            <span>アイスクリーム 🍧</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Image 21 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/oiso.jpeg" alt="nyum">
+          <div class="img-overlay">
+            <span> 韓国料理 🍜</span>
+          </div>
+        </div>
+      </div>
+      <!-- Image 21 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/icecream.jpeg" alt="nyum">
+          <div class="img-overlay">
+            <span> アイスクリーム🍦 </span>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- Image 22 (Life) -->
+      <div class="mygallery-item" data-category="life">
+        <div class="mygallery-img-wrapper">
+          <img src="images/nasikkabu.jpeg" alt="nyum">
+          <div class="img-overlay">
+            <span> 天国 🍚</span>
+          </div>
+        </div>
+      </div>
+
+
+    </div> <!-- End Grid -->
+
+  </div>
+</div>
+
+<!-- GALLERY SECTION STYLING -->
+<style>
+  /* Isolated wrapper matching your master card design specs */
+  .mygallery-layout-box {
+    display: block;
+    width: 100%;
+    max-width: 900px; 
+    margin: 30px auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+  }
+
+  .mygallery-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 35px;
+    box-sizing: border-box;
+  }
+
+  .mygallery-header h2 {
+    color: #4682B4; 
+    margin: 0 0 5px 0;
+    font-size: 2rem;
+  }
+
+  .mygallery-tagline {
+    color: #4682B4;
+    font-weight: 600;
+    margin: 0 0 30px 0;
+  }
+
+  /* --- CATEGORY FILTERS --- */
+  .mygallery-filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    background-color: pink;
+    color: #6a1b9a;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+  }
+
+  .filter-btn:hover {
+    background-color: skyblue;
+  }
+
+  /* When button is clicked / active */
+  .filter-btn.active {
+    background-color: salmonpink;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(59, 32, 115, 0.2);
+  }
+
+  /* --- PHOTO GRID --- */
+  .mygallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+  }
+
+  /* Gallery Item Container with clean entry transition */
+  .mygallery-item {
+    display: block;
+    animation: fadeIn 0.4s ease forwards;
+  }
+
+  /* Image Aspect-Ratio Box */
+  .mygallery-img-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Forces perfectly uniform square images */
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  }
+
+  .mygallery-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+
+  /* --- MODERN SMOOTH HOVER OVERLAY --- */
+  .img-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(59, 32, 115, 0.8), rgba(106, 27, 154, 0.2));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .img-overlay span {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transform: translateY(15px);
+    transition: transform 0.3s ease;
+    letter-spacing: 0.5px;
+  }
+
+  /* Hover Actions combined */
+  .mygallery-img-wrapper:hover img {
+    transform: scale(1.08); /* Zoom out effect */
+  }
+
+  .mygallery-img-wrapper:hover .img-overlay {
+    opacity: 1; /* Fades the color background in */
+  }
+
+  .mygallery-img-wrapper:hover .img-overlay span {
+    transform: translateY(0); /* Text slides smoothly upwards */
+  }
+
+  /* Simple entry fade-in for filtered photos */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  /* Mobile Grid View Optimization */
+  @media (max-width: 550px) {
+    .mygallery-grid {
+      grid-template-columns: repeat(2, 1fr); /* 2 items side-by-side on mobile screen */
+      gap: 12px;
+    }
+    .mygallery-card {
+      padding: 20px;
+    }
+    .img-overlay span {
+      font-size: 0.9rem;
+    }
+  }
+</style>
+
+<!-- GALLERY SCRIPT LOGIC -->
+<script>
+  (function() {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.mygallery-item');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        // Remove active class from previous selected button
+        document.querySelector('.filter-btn.active').classList.remove('active');
+        // Add active status to clicked button
+        this.classList.add('active');
+
+        const filterValue = this.getAttribute('data-filter');
+
+        galleryItems.forEach(item => {
+          // Re-trigger animation cleanly
+          item.style.animation = 'none';
+          item.offsetHeight; // Triggers browser layout reflow mechanism
+          item.style.animation = 'fadeIn 0.4s ease forwards';
+
+          if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+  })();
+</script>

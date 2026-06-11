@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>My Interests</title>
+
+<nav class="custom-navbar">
+    <div class="nav-left">
+        <a href="index.html" class="home-icon">🏠</a>
+    </div>
+
+    <div class="nav-right">
+<a href="index.html" class="nav-item">HOME</a>
+        <a href="aboutme.html" class="nav-item">ABOUT ME</a>
+        <a href="education.html" class="nav-item">EDUCATION</a>
+        <a href="family.html" class="nav-item">FAMILY</a>
+        <a href="gallery.html" class="nav-item">GALLERY</a>
+        <a href="interests.html" class="nav-item">INTERESTS</a>
+        <a href="contact.html" class="nav-item">CONTACT</a>
+    </div>
+</nav>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .custom-navbar {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;            
+        background-color: skyblue;      
+        padding: 15px 40px;
+        width: 100%;
+    }
+
+    /* Left Side Container styling */
+    .nav-left {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-left .home-icon {
+        text-decoration: none;
+        font-size: 1.8rem;
+        background-color: pink; 
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Right Side Container styling */
+    .nav-right {
+        display: flex;
+        gap: 25px; 
+        align-items: center; 
+    }
+
+    /* Minimal Text Link Style */
+    .nav-item {
+        text-decoration: none;
+        color: #1c2434; 
+        font-size: 0.95rem;
+        font-weight: 700; 
+        letter-spacing: 0.5px;
+        padding: 6px 0;
+        position: relative; /* Setup anchor point for the bottom line */
+        transition: color 0.2s ease;
+    }
+
+    /* --- THE HOVER UNDERLINE --- */
+    .nav-item::after {
+        content: '';
+        position: absolute;
+        bottom: -2px; /* Places the line slightly under the text */
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: black;
+        transform: scaleX(0); /* Hidden by default */
+        transition: transform 0.25s ease;
+    }
+
+    /* Show the line ONLY when the mouse hovers over it */
+    .nav-item:hover::after {
+        transform: scaleX(1);
+    }
+    
+    .nav-item:hover {
+        color: black;
+    }
+
+    /* Mobile Responsive Layout */
+    @media (max-width: 800px) {
+        .custom-navbar {
+            flex-direction: column;
+            gap: 15px;
+            padding: 15px;
+        }
+        .nav-right {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+    }
+</style>
+
+<section class="interests-notebook">
+    <div class="notebook-header">
+        <h2>GeT To Know My <span class="highlight-pink">InTeReStS</span></h2>
+       
+    </div>
+
+    <div class="scrapbook-grid">
+        
+        <div class="polaroid-card pink-theme tilt-left">
+            <div class="tape-sticker"></div>
+            <div class="photo-frame">
+                <img src="images/music.jpeg" alt="Music Interests">
+                <span class="sticker-emoji">🎵</span>
+            </div>
+            <div class="card-caption">
+                <h3>my current faves</h3>
+                <ul>
+                    <li> 🎵Lngshot - never let go (rnb)</li>
+                    <li> 🎵BND - one and only (pop)</li>
+                    <li> 🎵BTS - my time (contemporary rnb)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="polaroid-card blue-theme tilt-right">
+            <div class="tape-sticker blue-tape"></div>
+            <div class="photo-frame">
+                <img src="images/webtoon.jpeg" alt="Drama Interests">
+                <span class="sticker-emoji">📺</span>
+            </div>
+            <div class="card-caption">
+                <h3>webtoon & kdramas</h3>
+                <ul>
+                    <li>💙 Operation: True Love</li>
+                    <li>💙 Your smile is a trap!</li>
+                    <li>💙 No office romance!</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="polaroid-card blue-theme tilt-left">
+            <div class="tape-sticker blue-tape"></div>
+            <div class="photo-frame">
+                <img src="images/movies.jpeg" alt="Movie Interests">
+                <span class="sticker-emoji">🎬</span>
+            </div>
+            <div class="card-caption">
+                <h3>movie nights</h3>
+                <ul>
+                    <li>🎬 Flipped</li>
+                    <li>🎬 Lost in the stars</li>
+                    <li>🎬 10 Things I Hate About You</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="polaroid-card pink-theme tilt-right">
+            <div class="tape-sticker"></div>
+            <div class="photo-frame">
+                <img src="images/desserts.jpeg" alt="Food Hobbies">
+                <span class="sticker-emoji">🍪</span>
+            </div>
+            <div class="card-caption">
+                <h3>sweet treats & eats</h3>
+                <ul>
+                    <li>🍜 love Chinese and Korean</li>
+                    <li>🍵 Prefer tea over coffee</li>
+                    <li>🍨 Exploring local cafes</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="polaroid-card pink-theme tilt-right">
+            <div class="tape-sticker"></div>
+            <div class="photo-frame">
+                <img src="images/makeup.jpeg" alt="Selfcare">
+                <span class="sticker-emoji">💅🏻</span>
+            </div>
+            <div class="card-caption">
+                <h3>cosmetics</h3>
+                <ul>
+                    <li>💅🏻 Bold make up</li>
+                    <li>🩷 Pinkish make up</li>
+                    <li>💄 Skills over high end products</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="polaroid-card blue-theme tilt-left">
+            <div class="tape-sticker blue-tape"></div>
+            <div class="photo-frame">
+                <img src="images/styles.jpeg" alt="Styles">
+                <span class="sticker-emoji">👚</span>
+            </div>
+            <div class="card-caption">
+                <h3>fashion</h3>
+                <ul>
+                    <li>👚 Streetwear</li>
+                    <li>👖 Jeans</li>
+                    <li>🎽 Casual outfits</li>
+                </ul>
+            </div>
+        </div>
+
+      <div class="polaroid-card pink-theme tilt-right">
+            <div class="tape-sticker pink-tape"></div>
+            <div class="photo-frame">
+                <img src="images/yt.jpeg" alt="Youtube videos">
+                <span class="sticker-emoji">🎬</span>
+            </div>
+            <div class="card-caption">
+                <h3>movie nights</h3>
+                <ul>
+                    <li>🎬 Go ONE!!!</li>
+                    <li>🎬 What door!</li>
+                    <li>🎬 TWS club</li>
+                </ul>
+            </div>
+        </div>
+
+
+
+    </div>
+</section>
+
+<style>
+    /* --- NOTEBOOK CANVAS BACKGROUND --- */
+    .interests-notebook {
+        background-color: #fdfbf7; /* Warm cream paper color */
+        /* Creates the horizontal notebook line pattern seen in image_69eed7.jpg */
+        background-image: linear-gradient(#e8e2d5 1px, transparent 1px);
+        background-size: 100% 32px;
+        padding: 60px 20px;
+        min-height: 100vh;
+        position: relative;
+    }
+
+    /* Notebook Title Styling */
+    .notebook-header {
+        text-align: center;
+        margin-bottom: 50px;
+        position: relative;
+    }
+
+    .notebook-header h2 {
+        font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif;
+        font-size: 3rem;
+        color: #2c2c2c;
+        text-transform: none;
+        letter-spacing: -1px;
+    }
+
+    .highlight-pink {
+        color: #e56b8f; /* Beautiful journal pink */
+        position: relative;
+    }
+
+    .journal-date {
+        font-family: 'Courier New', Courier, monospace;
+        color: #2b5c8f; /* Journal blue accent text */
+        font-weight: bold;
+        font-size: 1.2rem;
+        margin-top: 5px;
+    }
+
+    /* Grid layout for scatter polaroids */
+    .scrapbook-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-top: 20px;
+    }
+
+    /* --- POLAROID CARDS FRAME --- */
+    .polaroid-card {
+        background: #ffffff;
+        padding: 15px 15px 25px 15px;
+        box-shadow: 5px 8px 20px rgba(0, 0, 0, 0.06);
+        position: relative;
+        transition: transform 0.3s ease;
+    }
+
+    .polaroid-card:hover {
+        transform: scale(1.03) rotate(0deg) !important; /* Straights up nicely on hover */
+        z-index: 10;
+    }
+
+    /* Color Theme Borders */
+    .pink-theme {
+        border: 3px dashed #ffb3ba;
+    }
+
+    .blue-theme {
+        border: 3px dashed #bae1ff;
+    }
+
+  
+    .photo-frame {
+        width: 100%;
+        height: 200px;
+        background-color: #f0f0f0;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .photo-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+
+    .sticker-emoji {
+        position: absolute;
+        bottom: 8px;
+        right: 8px;
+        font-size: 1.5rem;
+        background: white;
+        padding: 4px;
+        border-radius: 50%;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* Sticky Tape Deco Effects on top of cards */
+    .tape-sticker {
+        position: absolute;
+        top: -18px;
+        left: 35%;
+        width: 80px;
+        height: 24px;
+        background-color: rgba(255, 179, 186, 0.6); 
+        transform: rotate(-4deg);
+    }
+
+    .blue-tape {
+        background-color: rgba(186, 225, 255, 0.6); 
+        transform: rotate(3deg);
+    }
+
+    .card-caption {
+        margin-top: 15px;
+    }
+
+    .card-caption h3 {
+        font-family: 'Comic Sans MS', sans-serif;
+        font-size: 1.15rem;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .pink-theme h3 { color: #d15275; }
+    .blue-theme h3 { color: #2b5c8f; }
+
+    .card-caption ul {
+        list-style: none;
+        padding-left: 5px;
+    }
+
+    .card-caption li {
+        font-size: 0.9rem;
+        line-height: 1.6;
+        font-weight: 600;
+        color: #444444;
+    }
+
+
+    .tilt-left { transform: rotate(-3deg); }
+    .tilt-right { transform: rotate(3deg); }
+
+    
+    @media (max-width: 600px) {
+        .notebook-header h2 { font-size: 2.2rem; }
+        .tilt-left, .tilt-right { transform: none; }
+
+
+}
+    }
+</style>
+
+
+<div class="table-container">
+    <table class="complex-interests-table">
+        <thead>
+          
+            <tr>
+                <th rowspan="2" id="th-cat">Media Category</th>
+                <th rowspan="2" id="th-title">Title / Name</th>
+                <th colspan="2" id="th-details">Entertainment Details</th>
+                <th colspan="2" id="th-review">My Personal Review</th>
+            </tr>
+            
+            <tr>
+                <th id="th-genre" headers="th-details">Genre / Type</th>
+                <th id="th-release" headers="th-details">Release Year</th>
+                <th id="th-status" headers="th-review">Status</th>
+                <th id="th-rating" headers="th-review">Rating</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            <!-- ROW GROUP 1: DRAMAS (Spans 2 rows vertically) -->
+            <tr>
+                <td rowspan="2" id="cat-kdrama" headers="th-cat" class="category-cell drama-bg">Dramas</td>
+                <td id="title-bp" headers="th-title">True Beauty</td>
+                <td headers="cat-drama title-bp th-genre">Rom-Com</td>
+                <td headers="cat-drama title-bp th-release">2020</td>
+                <td headers="cat-drama title-bp th-status"><span class="badge completed">Completed</span></td>
+                <td headers="cat-kdrama title-bp th-rating" class="rating-stars">3/5⭐Quite cringe...</td>
+            </tr>
+            <tr>
+                <!-- Category cell is omitted here because it's covered by the rowspan="2" above -->
+                <td id="title-tw" headers="th-title">Reply 1988</td>
+                <td headers="cat-kdrama title-tw th-genre">Youth</td>
+                <td headers="cat-kdrama title-tw th-release">2016</td>
+                <td headers="cat-kdrama title-tw th-status"><span class="badge completed">Completed</span></td>
+                <td headers="cat-kdrama title-tw th-rating" class="rating-stars">4/5⭐Good but it's slow burn</td>
+            </tr>
+
+            
+            <tr>
+                <td rowspan="2" id="cat-music" headers="th-cat" class="category-cell music-bg">Music 🎵</td>
+                <td id="title-bts" headers="th-title">BTS Jungkook/My Time</td>
+                <td headers="cat-music title-bts th-genre">K-Pop / R&B</td>
+                <td headers="cat-music title-bts th-release">2020</td>
+                <td headers="cat-music title-bts th-status"><span class="badge active">On Repeat</span></td>
+                <td headers="cat-music title-bts th-rating" class="rating-stars">5/5⭐Calm, good vocal</td>
+            </tr>
+            <tr>
+                <td id="title-1V" headers="th-title">1VERSE</td>
+                <td headers="cat-music title-1V th-genre">K-Pop / Hip Hop</td>
+                <td headers="cat-music title-1V th-release">2026</td>
+                <td headers="cat-music title-1V th-status"><span class="badge active">On Repeat</span></td>
+                <td headers="cat-music title-1V th-rating" class="rating-stars">5/5⭐ Catchy and nice!</td>
+            </tr>
+
+
+            <tr>
+                <td id="cat-movie" headers="th-cat" class="category-cell -bg">Movie ☕</td>
+                <td id="title-cafe" headers="th-title">Flipped</td>
+                <td headers="cat-movie title-movie th-genre">Romance Comedy</td>
+                <td headers="cat-movie title-movie th-release">2010</td>
+                <td headers="cat-movie title-movie th-status"><span class="badge casual">Completed</span></td>
+                <td headers="cat-hobby title-cafe th-rating" class="rating-stars">4/5⭐Light romance movie, male lead quite annoying...</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<style>
+   
+    .table-container {
+        max-width: 950px;
+        margin: 40px auto;
+        padding: 0 20px;
+        overflow-x: auto; 
+    }
+
+
+    .complex-interests-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: #B3E5FC;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 8px 24px rgba(140, 122, 169, 0.15); /* Soft lavender tinted shadow */
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+        .complex-interests-table thead tr {
+        background-color: #bae1ff; 
+    }
+
+    .complex-interests-table th {
+        color: #333333;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+        padding: 14px 10px;
+        border: 2px solid #ffffff; 
+        text-align: center;
+    }
+
+
+    .complex-interests-table td {
+        padding: 15px 12px;
+        text-align: center;
+        font-size: 0.9rem;
+        color: #4f4f4f;
+        border-bottom: 1px dashed #ffccd5; 
+        border-right: 1px dashed #ffccd5;
+    }
+
+
+    .complex-interests-table td[headers~="th-title"] {
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+        font-weight: bold;
+        color: #2c2c2c;
+    }
+
+   
+    .category-cell {
+        font-weight: bold;
+        font-size: 1rem !important;
+        color: #ffffff !important;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.15);
+        border-right: 2px solid #ffffff !important;
+    }
+    
+
+    .drama-bg { background: linear-gradient(135deg, #ffb6c1, #ffccd5); } 
+    .music-bg  { background: linear-gradient(135deg, #a795c4, #c3b5db); } 
+    .movie-bg  { background: linear-gradient(135deg, #bae1ff, #d0e8ff); } 
+
+
+    .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 0.75rem;
+        font-weight: bold;
+        letter-spacing: 0.3px;
+    }
+    .badge.completed { background-color: #e2f5e7; color: #2e7d32; }
+    .badge.active    { background-color: #fff1dc; color: #b78103; }
+    .badge.casual    { background-color: #e3f2fd; color: #1565c0; }
+
+    /* --- RATING STAR EXTRA LARGE VIEW --- */
+    .rating-stars {
+        font-size: 1rem;
+        letter-spacing: 2px;
+    }
+</style>
+</head>
+</body>
